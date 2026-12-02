@@ -1,0 +1,9 @@
+LAB 02 - TASK 04
+Title: Locating Web Elements Using XPath
+
+Result:
+Successfully located web elements using XPath in Selenium WebDriver.
+
+The required elements were identified and accessed successfully.
+
+Status: PASSED

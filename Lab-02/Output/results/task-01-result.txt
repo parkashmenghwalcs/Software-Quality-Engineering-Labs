@@ -1,0 +1,9 @@
+LAB 02 - TASK 01
+Title: Locating Web Elements Using ID
+
+Result:
+Successfully located web elements using their ID attribute in Selenium WebDriver.
+
+The required elements were identified and accessed successfully.
+
+Status: PASSED

@@ -1,0 +1,23 @@
+LAB 01 – TASK 01 EXECUTION RESULT
+
+Task: Selenium WebDriver – Website Navigation
+
+Objective:
+To launch Chrome, navigate between multiple websites, retrieve website titles and URLs, and test browser back and forward navigation.
+
+Technologies:
+- Python
+- Selenium WebDriver
+- Google Chrome
+
+Execution Results:
+1. Google opened successfully.
+2. Wikipedia opened successfully.
+3. Python.org opened successfully.
+4. Browser back navigation returned to Google.
+5. Browser forward navigation returned to Wikipedia.
+6. Browser closed successfully.
+
+Final Status: PASS
+
+Screenshot: task-01-output.png

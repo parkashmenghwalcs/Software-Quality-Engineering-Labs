@@ -1,0 +1,9 @@
+LAB 02 - TASK 03
+Title: Locating Web Elements Using CSS Selector
+
+Result:
+Successfully located web elements using CSS Selectors in Selenium WebDriver.
+
+The required elements were identified and accessed successfully.
+
+Status: PASSED

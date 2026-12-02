@@ -1,0 +1,16 @@
+LAB 01 - TASK 03
+Title: Refresh and Compare Titles
+
+Result:
+Successfully refreshed the browser page using Selenium WebDriver.
+
+Operations performed:
+1. Opened the required website.
+2. Retrieved the page title.
+3. Refreshed the browser page.
+4. Retrieved the title again.
+5. Compared both page titles.
+
+Status: PASSED
+
+Screenshot: Available in Output/screenshots.

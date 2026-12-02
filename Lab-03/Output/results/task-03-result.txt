@@ -1,0 +1,15 @@
+LAB 03 - TASK 03
+Exercise 5: Radio Button Selection
+
+Website: https://demoqa.com/automation-practice-form
+
+Actions:
+1. Located the available gender radio options.
+2. Selected Male and checked its state.
+3. Selected Female.
+4. Verified that Female was selected and Male and Other were not selected.
+
+Expected verification:
+Only one radio option in the same group should remain selected.
+
+Execution status: TO BE CONFIRMED AFTER RUNNING THE SCRIPT

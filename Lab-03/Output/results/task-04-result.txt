@@ -1,0 +1,16 @@
+LAB 03 - TASK 04
+Exercise 6: Dropdown Selection
+
+Website: https://www.selenium.dev/selenium/web/web-form.html
+
+Actions:
+1. Located the standard HTML select dropdown.
+2. Selected an option by visible text.
+3. Selected an option by zero-based index.
+4. Selected an option by value.
+5. Printed the selected option after each action.
+
+Expected verification:
+The selected option should be printed after each selection, and the final selected option should have value 1.
+
+Execution status: TO BE CONFIRMED AFTER RUNNING THE SCRIPT

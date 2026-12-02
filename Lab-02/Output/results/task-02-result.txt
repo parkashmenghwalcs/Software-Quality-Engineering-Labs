@@ -1,0 +1,9 @@
+LAB 02 - TASK 02
+Title: Locating Web Elements Using Name
+
+Result:
+Successfully located web elements using their Name attribute in Selenium WebDriver.
+
+The elements were identified and accessed successfully.
+
+Status: PASSED

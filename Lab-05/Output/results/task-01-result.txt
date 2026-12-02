@@ -1,0 +1,26 @@
+LAB 05 - TASK 01 : TEST CHARTER
+Generated: 2026-12-01 06:17
+======================================================================
+Application Under Test : ParaBank - Update Contact Info
+Time-box               : 45 minutes
+
+CHARTER (template form)
+  Explore     : the Update Contact Info (Update Profile) form
+  With        : blank, boundary-length, wrong-data-type and special-character input in every field, plus back/refresh interruptions
+  To Discover : missing or inconsistent field validation, data-integrity problems after an update, and unhandled errors
+
+CHARTER (2-line sentence form)
+  Explore the Update Contact Info (Update Profile) form with blank, boundary-length, wrong-data-type and special-character input in every field, plus back/refresh interruptions
+  to discover missing or inconsistent field validation, data-integrity problems after an update, and unhandled errors.
+
+HEURISTICS TO APPLY
+  - CRUD (update, then re-read the saved values)
+  - Boundary & Data-Type tour
+  - Interrupt testing (back / refresh / navigate away)
+
+CHARTER SELF-CHECK
+  [PASS] Charter has Explore / With / To Discover filled
+  [PASS] Charter is 2 lines max
+  [PASS] Target screen is named (Update Contact Info)
+  [PASS] At least 2 heuristics from Section 2.3 chosen
+  [PASS] Time-box is 45 minutes

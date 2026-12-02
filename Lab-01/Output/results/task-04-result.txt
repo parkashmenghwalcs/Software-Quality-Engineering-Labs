@@ -1,0 +1,16 @@
+LAB 01 - TASK 04
+Title: Browser Navigation Operations
+
+Result:
+Successfully executed browser navigation operations using Selenium WebDriver.
+
+Operations performed:
+1. Launched Google Chrome.
+2. Opened the required websites.
+3. Performed browser navigation operations.
+4. Verified the browser response.
+5. Closed the browser successfully.
+
+Status: PASSED
+
+Screenshot: Available in Output/screenshots.

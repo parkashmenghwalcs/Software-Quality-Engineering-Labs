@@ -1,0 +1,26 @@
+LAB 05 - TASK 03 : SESSION REPORT
+Generated: 2026-12-01 06:17
+======================================================================
+Charter               : Explore the Update Contact Info (Update Profile) form with blank, boundary-length, wrong-data-type and special-character input in every field, plus back/refresh interruptions
+                        to discover missing or inconsistent field validation, data-integrity problems after an update, and unhandled errors.
+Tester Name / Roll No.: Parkash Menghwal / <WRITE YOUR ROLL NO HERE>
+Start Time / End Time : (session not run yet) / (session not run yet)
+
+AREAS COVERED
+  (Run exercise4.py first - no session notes found.)
+
+BUGS FOUND  (candidates - confirm each manually before submitting)
+  (none recorded yet)
+
+QUESTIONS RAISED FOR THE TEAM
+  - What are the intended validation rules (max length, allowed characters) for each profile field?
+  - Is a phone number required, and what format is valid?
+  - Should the zip code be checked against the state / city?
+  - Should special characters and HTML be stripped or encoded on save?
+
+COVERAGE GAPS / WHAT WAS NOT TESTED
+  - Other browsers and mobile view (Chrome only).
+  - Session timeout while the form is open.
+  - Two browser tabs editing the same profile at once.
+  - Server-side validation bypass (direct request) - out of scope for this lab.
+  - Accessibility (keyboard-only use, screen reader labels).

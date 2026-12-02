@@ -1,0 +1,16 @@
+LAB 03 - TASK 01
+Exercise 3: Registration Form Basics
+
+Website: https://demoqa.com/automation-practice-form
+
+Actions:
+1. Opened the DemoQA practice registration form.
+2. Entered first name, last name, and email.
+3. Selected the Male gender option.
+4. Entered a mobile number.
+5. Verified the entered values and selected gender.
+
+Expected verification:
+All entered values should match the supplied test data and the Male radio option should be selected.
+
+Execution status: TO BE CONFIRMED AFTER RUNNING THE SCRIPT

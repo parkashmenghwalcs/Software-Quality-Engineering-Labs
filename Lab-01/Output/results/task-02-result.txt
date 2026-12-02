@@ -1,0 +1,17 @@
+LAB 01 - TASK 02
+Title: Back and Forward Navigation
+
+Result:
+Successfully performed browser navigation using Selenium WebDriver.
+
+Operations performed:
+1. Opened Google.
+2. Navigated to Wikipedia.
+3. Navigated to Python.org.
+4. Used browser Back navigation.
+5. Used browser Forward navigation.
+6. Verified browser page navigation.
+
+Status: PASSED
+
+Screenshot: Available in Output/screenshots.

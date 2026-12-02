@@ -1,0 +1,47 @@
+LAB 05 - TASK 04 : PAIR EXPLORATORY TESTING - SHARED SESSION REPORT
+Generated: 2026-12-01 06:17
+======================================================================
+Target       : ParaBank - Find Transactions (under Accounts Overview)
+Time-box     : 20 minutes; swap Driver/Navigator at the 10-minute mark
+Charter      : Explore the Find Transactions page with invalid, boundary and unusual search criteria (transaction ID, date, date range, amount) to discover validation gaps and incorrect results.
+Start / End  : <hh:mm> / <hh:mm>
+
+ROLES
+  00:00-10:00  Driver = Parkash Menghwal | Navigator = <Classmate name>
+  10:00-20:00  Driver = <Classmate name> | Navigator = Parkash Menghwal
+
+TEST IDEAS PLANNED (tick off during the session)
+  Find by Transaction ID:
+    [ ] valid ID
+    [ ] letters instead of digits
+    [ ] negative number
+    [ ] very long number
+    [ ] empty
+  Find by Date:
+    [ ] valid MM-DD-YYYY
+    [ ] wrong format (2026/12/01)
+    [ ] impossible date (02-30-2026)
+    [ ] future date
+    [ ] empty
+  Find by Date Range:
+    [ ] from > to
+    [ ] same day
+    [ ] range with no transactions
+    [ ] one side blank
+  Find by Amount:
+    [ ] valid amount
+    [ ] 0
+    [ ] negative amount
+    [ ] letters
+    [ ] many decimals (10.999)
+    [ ] huge value
+  Interrupt:
+    [ ] search then browser back
+    [ ] refresh results page
+    [ ] switch account in dropdown mid-search
+
+ISSUES FOUND (with finder)
+  (none entered yet - add them to ISSUES in this file and re-run)
+
+COVERAGE GAPS
+  - Fill in after the session: what you did NOT get to in 20 minutes.

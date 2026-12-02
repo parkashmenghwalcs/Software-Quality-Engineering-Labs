@@ -1,0 +1,15 @@
+LAB 03 - TASK 02
+Exercise 4: Checkbox State Verification
+
+Website: https://the-internet.herokuapp.com/checkboxes
+
+Actions:
+1. Located the first checkbox.
+2. Recorded its initial state using is_selected().
+3. Clicked the checkbox and verified that its state changed.
+4. Clicked it again and verified that it returned to its original state.
+
+Expected verification:
+The state after the first click should differ from the initial state. The state after the second click should equal the initial state.
+
+Execution status: TO BE CONFIRMED AFTER RUNNING THE SCRIPT

@@ -1,0 +1,3 @@
+PLACEHOLDER - not run yet.
+Run Tasks/Task-02/exercise4.py on your PC (needs internet + Chrome). It will overwrite this file
+with timestamped session notes and save screenshots into Output/screenshots/Task-02/.
