@@ -1,0 +1,10 @@
+
+SQE Lab 04 - Task 03
+Student: Parkash Menghwal
+Task: Enter student name in Prompt dialog and verify webpage response.
+
+Prompt message: Please enter your name
+Entered name: Parkash Menghwhal
+Page response: You entered Parkash Menghwal
+
+Status: PASS (after successful execution)

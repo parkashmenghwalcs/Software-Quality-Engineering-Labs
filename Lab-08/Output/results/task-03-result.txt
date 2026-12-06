@@ -1,0 +1,13 @@
+LAB 08 - TASK 03
+Expected result when the test passes:
+test_page_title ... ok
+
+Ran 1 test
+OK
+
+When an assertion fails or an error occurs in the test, tearDown() detects the failure
+and saves a timestamped PNG such as:
+failure_20261206_135500.png
+
+The filename timestamp shown here is only an example. A failure screenshot is generated
+only when the test actually fails; do not submit a fabricated failure image.

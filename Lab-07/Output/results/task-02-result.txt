@@ -1,0 +1,18 @@
+SQE LAB 05 - TASK 02 RESULT / COMPARISON
+
+The script measures:
+1. Time taken by find_element() with a 10-second implicit wait.
+2. Time taken by WebDriverWait until the same button becomes clickable.
+
+Expected observation:
+- The implicit wait may locate the button quickly because it is already in the DOM,
+  even while it is disabled.
+- The explicit wait continues until the button becomes clickable.
+- Therefore, the two timings measure different conditions and should not be treated
+  as a direct like-for-like speed comparison.
+
+Conclusion:
+Implicit wait is global and is mainly for locating elements. Explicit wait is
+condition-based and is more suitable for dynamic interactions.
+
+Run the script to record actual timings on your computer.

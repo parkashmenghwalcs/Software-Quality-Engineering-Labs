@@ -1,0 +1,9 @@
+SQE LAB 05 - TASK 01 EXPECTED OUTPUT
+Enable After button is now clickable: Will enable 5 seconds
+Enable After button clicked successfully.
+Visible After button appeared: Will appear 5 seconds
+Visible After button clicked successfully.
+Color-change element is visible: This text will change color
+All explicit-wait checks completed.
+
+Note: Exact browser text/output can vary. Run the script to save actual output.

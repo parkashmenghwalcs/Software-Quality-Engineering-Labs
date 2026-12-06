@@ -1,0 +1,9 @@
+
+SQE Lab 04 - Task 02
+Student: Parkash Menghwal
+Task: Handle confirmation dialog and capture the page result.
+
+Dialog message: Do you confirm action?
+Confirmation result: You selected Cancel
+
+Status: PASS

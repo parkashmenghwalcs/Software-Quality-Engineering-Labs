@@ -1,0 +1,20 @@
+
+SQE Lab 04 - Task 01
+Student: Parkash Menghwal
+Task: Handle Simple Alert, Confirmation Dialog, and Prompt Dialog.
+
+SIMPLE ALERT
+Alert text: You clicked a button
+Action: Alert accepted (OK)
+
+CONFIRM DIALOG
+Confirm text: Do you confirm action?
+Action: Confirmation dismissed (Cancel)
+Page result: You selected Cancel
+
+PROMPT DIALOG
+Prompt message: Please enter your name
+Entered name: Parkash Menghwal
+Page response: You entered Parkash Menghwal
+
+Status: PASS (after fixing the Prompt button click)

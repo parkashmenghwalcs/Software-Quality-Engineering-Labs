@@ -1,0 +1,15 @@
+LAB 08 - TASK 01
+Expected terminal messages (actual paths depend on your computer):
+
+Opening: https://www.wikipedia.org
+Screenshot saved: .../Output/screenshots/wikipedia_screenshot.png
+
+Opening: https://www.python.org
+Screenshot saved: .../Output/screenshots/python_screenshot.png
+
+Opening: https://example.com
+Screenshot saved: .../Output/screenshots/example_screenshot.png
+
+Task 1 completed: screenshots captured for all three websites.
+
+These are expected messages, not proof of execution. Run the script to generate the PNG files.

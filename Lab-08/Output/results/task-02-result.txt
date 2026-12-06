@@ -1,0 +1,7 @@
+LAB 08 - TASK 02
+Expected terminal message:
+Header located using CSS selector: header
+Header element screenshot saved: .../Output/screenshots/wikipedia_header.png
+
+The actual selector chosen depends on the current website DOM. If none of the selectors match,
+inspect the page with browser DevTools and update the selectors list.
